@@ -1,0 +1,12 @@
+# Dataset: download it separately, see README.md
+cat-dog/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local editor files
+*.code-workspace
+ignore.txt
