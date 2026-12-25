@@ -66,9 +66,17 @@ python model.py
 
 ## Results
 
-The included checkpoint is from epoch 19, with a validation loss of 0.0256 and 111/111 validation images correct.
+The included checkpoint (epoch 19) gets **98.6% accuracy on the test set** (138 of 140 images), which was not used for training or for choosing the checkpoint.
 
-The validation set is small and was also used to pick the checkpoint, so expect somewhat lower accuracy on new images. Accuracy on the test set has not been measured.
+| Test images | Correct | Accuracy |
+| --- | --- | --- |
+| Cats | 68 / 70 | 97.1% |
+| Dogs | 70 / 70 | 100% |
+| **Total** | **138 / 140** | **98.6%** |
+
+Both mistakes were cats labelled as dogs (`cat_113.jpg` and `cat_116.jpg`).
+
+On the validation set it got 111/111 correct with a loss of 0.0256, but that set was also used to pick the checkpoint, so the test result is the fairer measure.
 
 ## References
 
